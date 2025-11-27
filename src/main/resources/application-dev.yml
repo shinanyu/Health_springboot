@@ -33,7 +33,7 @@ server:
   port: 8080
   address: 0.0.0.0
 
-  ## jwt 설정
+## jwt 설정
 jwt:
   secret: medibear
   expiration-time: 1000000000
